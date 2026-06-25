@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты</title>
+    <link rel="stylesheet" href="style.css">.
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <h1> История компьютеров</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="about.html">О развитии</a></li>
+                <li><a href="contact.html" class="active">Контакты</a></li>
+            </ul>
+        </nav>
+        <button id="theme-toggle" aria-label="Переключить тему">🌙</button>
+    </header>
+
+    <main>
+        <section>
+            <h2>Свяжитесь с нами</h2>
+            <p>
+                Если у вас есть вопросы, предложения или вы хотите поделиться интересными фактами 
+                из истории вычислительной техники — напишите нам!
+            </p>
+            <address>
+                <p>Email:history@computers.example</p>
+                <p>Телефон:+7 (999) 123-67-67</p>
+                <p>Адрес: г. Барнаул, ул. Программистов, д. 42</p>
+            </address>
+        </section>
+
+        <section>
+            <h3>Оставьте сообщение</h3>
+            <form action="#" method="post">
+                <label for="name">Ваше имя:</label>
+                <input type="text" id="name" name="name" placeholder="Иван Петров" required>
+
+                <label for="email">Ваш email:</label>
+                <input type="email" id="email" name="email" placeholder="ivan@example.com" required>
+
+                <label for="message">Сообщение:</label>
+                <textarea id="message" name="message" rows="4" placeholder="Напишите что-нибудь..." required></textarea>
+
+                <button type="submit">Отправить</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© Нужных Д.В., 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
